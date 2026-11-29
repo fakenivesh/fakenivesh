@@ -5,11 +5,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:102a43,100:00e5ff&height=200&section=header&text=NIVESH&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20things%20beyond%20the%20ordinary&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,50:102a43,100:00e5ff&height=200&section=header&text=NIVESH&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Curious%20Mind.%20Creative%20Soul.%20Developer.&descAlignY=55&descSize=16" width="100%" />
 
 # `Hello, World!` 👋
 
-### I'm Nivesh — Developer, Linux Enthusiast & Curious Mind.
+### Hey, I'm Nivesh.
+
+**Cybersecurity Student · Developer · Linux Enthusiast · Storyteller · Lifelong Learner**
 
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fakenivesh)
 [![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)](https://kernel.org/)
@@ -23,30 +25,102 @@
 
 ```text
 Name       : Nivesh
-Role       : Cybersecurity Student & Developer
+Currently  : Exploring the world of technology and beyond
 OS         : Arch Linux
 Editor     : Neovim
 Shell      : Fish
-Philosophy : Understand. Experiment. Build.
+Languages  : Code, stories, and curiosity
+Philosophy : Understand deeply. Create freely. Keep exploring.
 ```
 
-I'm fascinated by how technology works beneath the surface.
+I'm someone who's curious about almost everything.
 
-From operating systems and computer architecture to artificial intelligence and embedded systems, I enjoy exploring different areas of computing and turning ideas into working projects.
+I love understanding how things work, whether it's an operating system, a neural network, the universe, or the fictional world inside a novel.
 
-I prefer understanding the internals, experimenting with technology, and building things from scratch.
+I enjoy building software, experimenting with hardware, exploring cybersecurity, writing stories, watching anime, reading novels, discovering science, and learning things simply because they fascinate me.
+
+I don't want to limit myself to a single field. I want to explore, connect different ideas, and create things of my own.
 
 ## `$ interests`
 
-| Area | Interests |
-|---|---|
-| 🐧 Linux | Arch Linux, Hyprland, system internals |
-| 🦀 Systems | Rust, performance, memory safety |
-| 🔐 Security | Networking, ethical hacking, forensics |
-| 🤖 AI / ML | LLMs, neural networks, local AI |
-| ⚡ Hardware | ESP32, embedded Rust, electronics |
-| 🌐 Backend | APIs, databases, self-hosting |
-| 📱 Development | Flutter, Dart, Tauri |
+### 💻 Technology & Engineering
+
+- 🐧 **Linux & Open Source** — Arch Linux, Hyprland, system customization and operating system internals.
+- 🦀 **Systems Programming** — Rust, memory safety, performance and low-level development.
+- 🔐 **Cybersecurity** — Networking, ethical hacking, digital forensics and system security.
+- 🤖 **Artificial Intelligence** — LLMs, neural networks, machine learning and local AI.
+- ⚡ **Electronics & Embedded Systems** — ESP32, microcontrollers, circuits and embedded Rust.
+- 🌐 **Infrastructure** — Self-hosting, servers, databases, networking and automation.
+- 📱 **Software Development** — Building applications, APIs and tools from scratch.
+
+### 🧪 Science & Curiosity
+
+- 🌌 Astronomy, space and the mysteries of the universe.
+- ⚛️ Physics, electronics and computer architecture.
+- 🧬 Biology, evolution and the complexity of life.
+- 🧠 Neuroscience, psychology and human behaviour.
+- 🔬 Mathematics, scientific discoveries and how the world works.
+- 🧩 Exploring unusual ideas, theories and thought experiments.
+
+### 📚 Books, Novels & Literature
+
+I love getting lost in fictional worlds, especially stories with deep world-building, interesting characters, layered mysteries and meaningful character development.
+
+Some of my favourite reads and interests:
+
+- **Lord of the Mysteries**
+- **Reverend Insanity**
+- **The Beginning After The End**
+- **A Regressor's Tale of Cultivation**
+- **Murim Login**
+
+Genres I enjoy: Fantasy, progression fantasy, cultivation, mystery, psychological fiction, adventure, romance and stories with intricate worlds.
+
+### 🎌 Anime & Manga
+
+Anime is more than entertainment. I enjoy its storytelling, characters, music, world-building and emotional moments.
+
+Some series I've enjoyed:
+
+- The Beginning After The End
+- The Apothecary Diaries
+- Why Raeliana Ended Up at the Duke's Mansion
+- The Angel Next Door Spoils Me Rotten
+- The Ancient Magus' Bride
+
+Always looking for another unforgettable story.
+
+### ✍️ Writing & World-building
+
+I also enjoy creating stories of my own.
+
+- Fantasy worlds and fictional kingdoms.
+- Character development and relationships.
+- Magic systems, lore and world-building.
+- Mystery, hidden histories and interconnected plots.
+- Original characters and long-form storytelling.
+
+One of my creative goals is to build fictional worlds that feel alive, with their own history, cultures, conflicts and characters.
+
+### 🎮 Games & Interactive Worlds
+
+I enjoy games that offer exploration, immersion, interesting mechanics and memorable stories.
+
+- Open-world adventures
+- RPGs and fantasy worlds
+- Racing and sim racing
+- Survival and horror
+- Indie games
+- Story-driven adventures
+
+### 🏃 Sports & Physical Activities
+
+- 🤾 Handball
+- 🏎️ Sim racing
+- 💪 Fitness and physical improvement
+- 🎯 Improving discipline, consistency and coordination
+
+---
 
 ## `$ tech_stack`
 
@@ -84,22 +158,25 @@ I prefer understanding the internals, experimenting with technology, and buildin
 
 A personal media tracking application for anime, manga, manhwa, novels, movies, series and games.
 
-- Rust backend
-- Cross-platform application development
+- Rust-powered backend
+- Cross-platform development
 - SQLite database
 - AniList integration
 
-**More projects coming soon...**
+**Beeha** — A Tamil-focused anime streaming project.
 
-Explore my repositories: [github.com/fakenivesh](https://github.com/fakenivesh?tab=repositories)
+**More experiments, ideas and projects are constantly in progress.**
+
+[Explore all my repositories →](https://github.com/fakenivesh?tab=repositories)
 
 ## `$ learning --now`
 
 - Advanced Rust and systems programming
-- Cybersecurity and network fundamentals
+- Cybersecurity and computer networking
 - Operating system internals
 - Machine learning and LLM architecture
 - Embedded development with ESP32
+- Science, mathematics and everything interesting
 
 ## `$ github --stats`
 
@@ -116,19 +193,25 @@ Explore my repositories: [github.com/fakenivesh](https://github.com/fakenivesh?t
 ## `$ git log --oneline`
 
 ```text
-Exploring new technologies...
-Learning something every day...
-Building projects one commit at a time...
+Exploring new ideas...
+Learning something unexpected...
+Building things that shouldn't exist yet...
+Writing worlds that don't exist...
+Repeat.
 ```
 
-## `$ exit`
+---
 
 <div align="center">
 
-### "The best way to understand something is to build it yourself."
+### A little philosophy
 
-**Thanks for visiting my profile!** ⭐
+*"There is too much to learn, too much to explore, and too little time to be curious about just one thing."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:102a43,100:09090f&height=100&section=footer" width="100%" />
+**Think deeply. Build boldly. Stay curious.**
+
+Thanks for stopping by! ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:102a43,100:09090f&height=110&section=footer" width="100%" />
 
 </div>
